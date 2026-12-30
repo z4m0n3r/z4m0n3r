@@ -1,13 +1,13 @@
 <h1 align="center">Olá, eu sou <strong>Gabriel Zamoner</strong> </h1>
 <p align="center">
-  <em> i build ideas • CyberSecurity & Arquitetura de projetos </em>
+  <em> i build ideas • CyberSecurity & Arquitetura de Software </em>
 </p>
 
 ---
 
  <tr>
     <td align="center" style="padding-top:16px;">
-      <strong>Soft Skills:</strong> Visão de Produto (Venture Building) · Arquitetura de Sistemas · Resolução de Problemas Complexos · Tradução de Requisitos de Negócio · Cybersecurity Mindset
+      <strong>Soft Skills:</strong> Visão de Produto (Venture Building) · Arquitetura de SoftWare · Automação · Cybersecurity Mindset
     </td>
   </tr>
 
