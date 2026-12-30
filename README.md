@@ -7,7 +7,7 @@
 
  <tr>
     <td align="center" style="padding-top:16px;">
-      <strong>Soft Skills:</strong> Visão de Produto (Venture Building) · Arquitetura de SoftWare · Automação · Cybersecurity Mindset
+      <strong>Soft Skills:</strong> Visão de Produto (Venture Building) · Arquitetura de SoftWare · Automação · Cybersecurity
     </td>
   </tr>
 
