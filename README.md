@@ -58,7 +58,7 @@
 </table>
 
 
-## 🏗️ Experiência & Atuação Profissional
+##  Atuação Técnica
 
 - **Desenvolvedor Full-Stack &amp; SaaS**
   - Atuação em todas as camadas do produto: interface, APIs REST, regras de negócio, modelagem de dados e infraestrutura em produção.
