@@ -60,14 +60,14 @@
 
 ## 🏗️ Experiência & Atuação Profissional
 
-* **Arquiteto de Soluções & Web Developer (SaaS)**
-    * Desenvolvimento de ecossistemas personalizados para empresas privadas, focando em escalabilidade, performance e modelos de negócio recorrentes.
-* **Product Architect & Analista de Requisitos**
-    * Tradução de necessidades de negócio em arquiteturas técnicas viáveis, garantindo que a engenharia de software entregue valor real ao cliente final.
-* **Engenharia de Inteligência Artificial (AI Engineering)**
-    * Especialista na integração de modelos de linguagem (LLMs) e agentes autônomos em ecossistemas de software, focando na automação de processos de negócio e análise preditiva de dados.
-* **Security Researcher**
-    * Execução de testes de vulnerabilidade e aplicação de protocolos de *Security-first* para garantir a integridade de sistemas complexos.
+**Full-Stack &amp; SaaS**
+  - Desenvolvimento de aplicações web completas e sistemas sob medida, com foco em escalabilidade, performance e receita recorrente.
+- **Requisitos &amp; Arquitetura**
+  - Levantamento de regras de negócio e tradução de problemas reais em desenho de sistema, fluxos e escopo técnico.
+- **IA &amp; Automação**
+  - Integração de LLMs, agentes e pipelines automatizados em produtos existentes para reduzir trabalho manual e apoiar decisões.
+- **Segurança Ofensiva &amp; Defesa**
+  - Testes de vulnerabilidade e aplicação de práticas *security-first* para proteger dados, APIs e infraestrutura.
 ---
     
 <img width="100%" src="https://raw.githubusercontent.com/z4m0n3r/z4m0n3r/output/snake-blue.svg" alt="Snake animation" />
