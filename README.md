@@ -60,15 +60,17 @@
 
 ## 🏗️ Experiência & Atuação Profissional
 
-**Full-Stack &amp; SaaS**
-   Desenvolvimento de aplicações web completas e sistemas sob medida, com foco em escalabilidade, performance e receita recorrente.
+- **Full-Stack & SaaS**
+  - Desenvolvimento de aplicações web completas e sistemas sob medida, com foco em escalabilidade, performance e receita recorrente.
   
- **Requisitos &amp; Arquitetura**
-   Levantamento de regras de negócio e tradução de problemas reais em desenho de sistema, fluxos e escopo técnico.
- **IA &amp; Automação**
-   Integração de LLMs, agentes e pipelines automatizados em produtos existentes para reduzir trabalho manual e apoiar decisões.
- **Segurança Ofensiva &amp; Defesa**
-   Testes de vulnerabilidade e aplicação de práticas *security-first* para proteger dados, APIs e infraestrutura.
+- **Requisitos & Arquitetura**
+  - Levantamento de regras de negócio e tradução de problemas reais em desenho de sistema, fluxos e escopo técnico.
+  
+- **IA & Automação**
+  - Integração de LLMs, agentes e pipelines automatizados em produtos existentes para reduzir trabalho manual e apoiar decisões.
+  
+- **Segurança Ofensiva & Defesa**
+  - Testes de vulnerabilidade e aplicação de práticas *security-first* para proteger dados, APIs e infraestrutura.
 ---
     
 <img width="100%" src="https://raw.githubusercontent.com/z4m0n3r/z4m0n3r/output/snake-blue.svg" alt="Snake animation" />
