@@ -60,30 +60,23 @@
 
 ## 🏗️ Experiência & Atuação Profissional
 
-* **Desenvolvedor Full-Stack & SaaS**
-* Atuação em todas as camadas do produto: interface, APIs REST, regras de negócio, modelagem de dados e infraestrutura em produção.
-
-* **Stack base:** TypeScript, React/Next.js, Node.js, Python, Docker, bancos SQL (PostgreSQL) e NoSQL (MongoDB).
-
-
-* **Arquitetura de Sistemas & Requisitos**
-* Levantamento de requisitos funcionais e não funcionais, modelagem de fluxos, definição de escopo técnico e escolha de stack/arquitetura conforme a restrição do projeto.
-
-* **Padrões & design:** DDD, Clean Architecture, Design Patterns e modelagem de domínio orientada ao problema.
-
-
-* **IA & Automação**
-* Integração de LLMs, agentes e pipelines automatizados em sistemas existentes para cortar trabalho manual.
-
-
-* **Engenharia de Dados & Algoritmos**
-* Construção de algoritmos, pipelines e estruturas voltadas a alto volume e fluxo contínuo de dados, aplicando lógica matemática e padrões de projeto para processamento eficiente.
-
-
-* **Segurança Ofensiva & Infraestrutura**
-* Testes de invasão (pentest), simulação de ataques e auditoria de vulnerabilidades, com cobertura ponta a ponta em aplicações, APIs e servidores.
-
-* **Arsenal & prática:** Burp Suite, Nmap, OWASP ZAP, SQLMap, Kali/Arch Linux e hardening de infraestrutura.
+- **Desenvolvedor Full-Stack &amp; SaaS**
+  - Atuação em todas as camadas do produto: interface, APIs REST, regras de negócio, modelagem de dados e infraestrutura em produção.
+  - **Stack base:** TypeScript, React/Next.js, Node.js, Python, Docker, bancos SQL (PostgreSQL) e NoSQL (MongoDB).
+  
+- **Arquitetura de Sistemas &amp; Requisitos**
+  - Levantamento de requisitos funcionais e não funcionais, modelagem de fluxos, definição de escopo técnico e escolha de stack/arquitetura conforme a restrição do projeto.
+  - **Padrões &amp; design:** DDD, Clean Architecture, Design Patterns e modelagem de domínio orientada ao problema.
+  
+- **IA &amp; Automação**
+  - Integração de LLMs, agentes e pipelines automatizados em sistemas existentes para cortar trabalho manual.
+  
+- **Engenharia de Dados &amp; Algoritmos**
+  - Construção de algoritmos, pipelines e estruturas voltadas a alto volume e fluxo contínuo de dados, aplicando lógica matemática e padrões de projeto para processamento eficiente.
+  
+- **Segurança Ofensiva &amp; Infraestrutura**
+  - Testes de invasão (pentest), simulação de ataques e auditoria de vulnerabilidades, com cobertura ponta a ponta em aplicações, APIs e servidores.
+  - **Arsenal &amp; prática:** Burp Suite, Nmap, OWASP ZAP, SQLMap, Kali/Arch Linux e hardening de infraestrutura.
 ---
     
 <img width="100%" src="https://raw.githubusercontent.com/z4m0n3r/z4m0n3r/output/snake-blue.svg" alt="Snake animation" />
